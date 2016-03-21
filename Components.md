@@ -51,7 +51,7 @@ consists of all of its implicitly and explicitly declared fields. Fields can be 
 supported .NET type; in particular, of primitive types such as ``int`` or ``bool``,
 ``enum`` types, array types, ``List<T>`` instances, references to other components, etc.
 
-The following example shows a non-exhaustive list of the different kinds of state that 
+The following example shows a non-exhaustive list of the different kinds of state that
 a component can have:
 
 ```csharp
@@ -69,7 +69,7 @@ class C : Component
 ``C``'s state consists of: The integer field ``_i``, the Boolean array field ``_b``, a
 state machine field ``_s`` (see below), a reference to a ``PressureSensor`` instance
 ``_sensor``, and an additional, implicitly declared field for the auto-implemented
-property ``P`` (``P`` additionaly declares two provided ports, see below). All of
+property ``P`` (``P`` additionally declares two provided ports, see below). All of
 the fields can store different values while the system is analyzed with S#.
 
 #### Range Restrictions
@@ -165,7 +165,7 @@ class Controller : Component
 }
 ```
 
-Fields of array and list types, for example, can also be marked as hidden. 
+Fields of array and list types, for example, can also be marked as hidden.
 Consider the following:
 
 ```csharp
@@ -272,8 +272,8 @@ the provided port they are bound to;  invoking an _unbound_ required port result
 ```csharp
 class C : Component
 {
-    public void ProvidedPort() 
-	{ 
+    public void ProvidedPort()
+	{
 		// ...
 	}
 }
@@ -297,7 +297,7 @@ and runtime ensure that the binding is established at runtime.
 
 ## Component and Port Behavior
 
-Behavior is code that is executed whenever a provided port is invoked. 
+Behavior is code that is executed whenever a provided port is invoked.
 S# supports two kinds of behavior: Sequential behavior,
 i.e., regular C# statements and expressions, as well as state machine behavior. In order
 to support abstractions of actual system or environment behavior, nondeterminism is also
@@ -383,8 +383,8 @@ class Controller : Component
 Adding a state machine to a component consists of three steps:
 
 1. An enumeration is added to the component that names the individual states of the state
-machine; for the pressure tank controller, this enumeration is called ``State`` and 
-comprises the four states ``Inactive``, ``Filling``, ``StoppedBySensor``, and 
+machine; for the pressure tank controller, this enumeration is called ``State`` and
+comprises the four states ``Inactive``, ``Filling``, ``StoppedBySensor``, and
 ``StoppedByTimer``.
 
 2. A field of type ``StateMachine<T>`` is added to the model. The generic parameter ``T``
@@ -463,7 +463,7 @@ changes and calling provided and required ports; if no root component overrides
 methods of all other components must be called explicitly, if necessary. For convenience,
 S# provides an ``Update(IComponent[])`` method and mulitple overloads that invoke the ``Update`` methods of all
 given components in the order of the components in the given array. The pressure tank
-controller, for instance, uses this ``Update`` method as follows: 
+controller, for instance, uses this ``Update`` method as follows:
 
 ```csharp
 public class Controller : Component
@@ -475,7 +475,7 @@ public class Controller : Component
     public override void Update()
     {
         Update(Sensor, Timer, Pump);
-		
+
         // ...
     }
 }
@@ -504,7 +504,7 @@ within these two groups is unspecified. In general, there should never be direct
 dependencies between components of the same group. Instead, we expect data between two system
 components, for instance, to be exchanged using some environment component; radio-
 based communication between two system components could be modeled that way.
-At the conceptual level, this restriction results in all components within the environment 
+At the conceptual level, this restriction results in all components within the environment
 and the system groups to be executed in parallel with no direct interactions with each other.
 
 S# currently has no support for modeling timing behavior or complex physical equations.

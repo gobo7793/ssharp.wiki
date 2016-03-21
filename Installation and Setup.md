@@ -9,7 +9,11 @@ Review S#'s Case Studies
 
 2. Open the S# solution ``SafetySharp.sln`` with Visual Studio 2015 Update 1.
 
-3. In the _Solution Explorer_, open the ``Models`` node; each of the case studies is
+3. For LTL model checking, be sure to follow the [LTSMin compilation
+instructions](Compiling LTSMin). Otherwise, LTL model checking and all test cases
+using LTL model checking will fail.
+
+4. In the _Solution Explorer_, open the ``Models`` node; each of the case studies is
 located in its own S# project.
 
   In each project, there are several [NUnit](http://www.nunit.org/)-based tests that
@@ -22,7 +26,10 @@ located in its own S# project.
   Adapter](https://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-4ecd1fe7175d)
   extension for Visual Studio.
 
-4. In the _solution explorer_, the ``visualizations`` projects under the ``Models`` node
+  **Be sure to force the tests to run in x64 mode. To do so, select "Tests -> Test Settings ->
+  Default Processor Architecture -> X64"**.
+
+5. In the _solution explorer_, the ``visualizations`` projects under the ``Models`` node
 contains the visualizations for the case studies.
 
   Right click on the ``Visualizations`` project and select "Debug -> Start new instance" to
@@ -91,6 +98,9 @@ Explorer" and click "Run All". For this to work, you must first install the [NUn
 Adapter](https://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-4ecd1fe7175d)
 extension for Visual Studio. The test executes and the exemplary empty model is model
 checked.
+
+  **Be sure to force the tests to run in x64 mode. To do so, select "Tests -> Test Settings ->
+  Default Processor Architecture -> X64"**.
 
 6. You are now ready to model and analyze your own case study.
 
