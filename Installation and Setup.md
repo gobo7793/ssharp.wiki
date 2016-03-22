@@ -13,7 +13,7 @@ Review S#'s Case Studies
 instructions](Compiling LTSMin). Otherwise, LTL model checking and all test cases
 using LTL model checking will fail.
 
-4. In the _Solution Explorer_, open the ``Models`` node; each of the case studies is
+4. In the "Solution Explorer", open the ``Models`` node; each of the case studies is
 located in its own S# project.
 
   In each project, there are several [NUnit](http://www.nunit.org/)-based tests that
@@ -26,8 +26,13 @@ located in its own S# project.
   Adapter](https://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-4ecd1fe7175d)
   extension for Visual Studio.
 
-  **Be sure to force the tests to run in x64 mode. To do so, select "Tests -> Test Settings ->
-  Default Processor Architecture -> X64"**.
+  **Note**: Be sure to force the tests to run in x64 mode. To do so, select "Tests -> Test Settings ->
+  Default Processor Architecture -> X64".
+
+  **Note**: Always use "Release" builds for model checking; "Debug" builds are significantly slower.
+
+  **Hint**: Click the icon next to the "Search" field in the "Test Explorer" in order to
+  group by "Project".
 
 5. In the _solution explorer_, the ``visualizations`` projects under the ``Models`` node
 contains the visualizations for the case studies.
@@ -99,8 +104,10 @@ Adapter](https://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-
 extension for Visual Studio. The test executes and the exemplary empty model is model
 checked.
 
-  **Be sure to force the tests to run in x64 mode. To do so, select "Tests -> Test Settings ->
-  Default Processor Architecture -> X64"**.
+  **Note**: Be sure to force the tests to run in x64 mode. To do so, select "Tests -> Test Settings ->
+  Default Processor Architecture -> X64".
+
+  **Note**: Always use "Release" builds for model checking; "Debug" builds are significantly slower.
 
 6. You are now ready to model and analyze your own case study.
 
