@@ -11,7 +11,7 @@ follow below.
 | Build Time | Normalization | S# Normalizers | S#-specific model fragments contained in the S# project are transformed to regular C# code. |
 | Build Time | Compilation | C# Compiler | The S# project is compiled with the standard C# compiler to produce an executable .NET assembly. |
 | Run Time | Model Initialization | User Code | A S# ``ModelBase`` instance is initialized in some arbirary way that is of no interest to S#; ``Component`` constructors are executed. No nondeterminism is supported. |
-| Run Time | Model Copying | S# Runtime | A deep copy of the ``ModelBase`` instance is made. **The next steps work on the copy, leaving the original instance unmodified**. |
+| Run Time | Model Copying | S# Runtime | A deep copy of the ``ModelBase`` instance is made. **Caution:** The next steps work on the copy, leaving the original instance unmodified. |
 | Run Time | Model Execution - Initial States | S# Runtime | Initial states of the model copy are computed. Nondeterminism is supported. |
 | Run Time | Model Execution - Model Steps | S# Runtime | The ``Update`` methods of the ``Component`` instances contained in the model copy are executed multiple times. Nondeterminism is supported. |
 | Run Time | Clean-Up | .NET Garbage Collector | The model copy is cleaned-up and garbage collected. |
@@ -73,9 +73,11 @@ purposes. The run time phase is divided into multiple separate steps:
 
 During the model initialization step, arbitrary C# code is executed that does not interact
 with S# other than by instantiating ``Component`` instances and a ``ModelBase`` instance.
-Constructors of the ``Component`` instances are executed; **nondeterminism via any of
-the ``Choose`` functions is not suported**. The ``Component.CreateBindings()`` method is
-executed in this step for all ``Component`` instances.
+Constructors of the ``Component`` instances are executed. The
+``Component.CreateBindings()`` method is executed in this step for all ``Component``
+instances.
+
+**Caution:** Nondeterminism via any of the ``Choose`` functions is not supported at this stage.
 
 ### Phase 3.2: Model Copying
 
@@ -97,8 +99,8 @@ standard types like arrays and delegates are copyable. S# components and other .
 classes such as ``List<T>`` that make use of only these types are also copyable. The data
 of all objects is copied over; no constructors are run on the copies.
 
-**Once the copy is made, all changes to the original model obviously do not affect the
-copies. It is not possible to reference any newly allocated objects from the copies.**
+**Caution:** Once the copy is made, all changes to the original model obviously do not affect the
+copies. It is not possible to reference any newly allocated objects from the copies.
 
 ### Phase 3.3: Model Execution
 
@@ -118,13 +120,15 @@ the ``IInitializable.Initialize()`` method on all objects in the model copy that
 that interface. In particular, ``Component`` implements ``IInitializable`` and provides
 the virtual ``Component.Initialize()`` method for convenience. ``Component`` must
 therefore simply override ``Component.Initialize()`` to participate in the initial state
-computation. **The family of nondeterministic ``Choose`` functions can be used during
-initial states computation.**
+computation.
 
-**Note that no port bindings should ever be established in ``Component.Initialize()`` as
+**Note:** The family of nondeterministic ``Choose`` functions can be used during
+initial states computation.
+
+**Caution:** Note that no port bindings should ever be established in ``Component.Initialize()`` as
 only one copy will see the new bindings when model checking. Use the
 ``Component.CreateBindings()`` method instead that is executed during the model
-initialization step.**
+initialization step.
 
 #### Model Stepping
 
