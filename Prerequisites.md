@@ -12,7 +12,7 @@ but waits for Microsoft to officially release [.NET Core](https://dotnet.github.
 
 #### Supported Development Environments
 
-S# requires Visual Studio 2015 Update 1. There is a [community
+S# requires Visual Studio 2015 Update 2. There is a [community
 edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 available that can be used [free of
 charge](https://www.visualstudio.com/support/legal/mt171547) in many cases, in particular
