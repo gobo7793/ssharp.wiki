@@ -7,7 +7,7 @@ Review S#'s Case Studies
 
 1. Clone the S# repository: ``git clone https://github.com/isse-augsburg/ssharp.git``.
 
-2. Open the S# solution ``SafetySharp.sln`` with Visual Studio 2015 Update 1.
+2. Open the S# solution ``SafetySharp.sln`` with Visual Studio 2015 Update 2.
 
 3. For LTL model checking, be sure to follow the [LTSMin compilation
 instructions](Compiling LTSMin). Otherwise, LTL model checking and all test cases
@@ -46,7 +46,7 @@ contains the visualizations for the case studies.
 Model and Analyze your own Case Studies with S#
 ---------------
 
-1. Open Visual Studio 2015 Update 1.
+1. Open Visual Studio 2015 Update 2.
 
 2. Create a new C# project by choosing "File -> New -> Project"; in the dialog, choose a
 solution name and select the "Class Library" template found under the "Visual C#"
