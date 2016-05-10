@@ -18,6 +18,7 @@ what is supported by which S# model checking back-end.
 | DCCA | no | yes |
 | LTL Checks | yes | no |
 | CTL Checks | no | no |
+| Hidden Variables in Formulas | no | yes |
 | Counter Examples | no | yes |
 | Exception Support | no | yes |
 | Distribution | [manual compilation required](Compiling LTSMin) | built into S# |
@@ -146,6 +147,8 @@ conditional access operator ``?.`` is used to save the counter example to disk i
 S# bug or the LTSMin back-end was used for model checking, which does not support counter
 example generation.
 
+**Note:** Never try to use hidden variables in a formula when model checking with LTSMin.
+
 ### Model Checking LTL Formulas
 
 Model checking of LTL formulas is only supported with LTSMin.
@@ -197,6 +200,8 @@ supports LTL
 3. Same as for invariant checks except that no counter example is generated.
 
 4. Same as for invariant checks except that no counter example is generated.
+
+**Note:** Never try to use hidden variables in a formula when model checking with LTSMin.
 
 ## Further Examples
 
