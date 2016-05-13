@@ -21,11 +21,11 @@ class Model : ModelBase
 	public const int Timeout = 59;
 
 	// 3
-	[Root(Role.Environment)]
+	[Root(RootKind.Plant)]
 	public Tank Tank { get; } = new Tank();
 
 	// 4
-	[Root(Role.System)]
+	[Root(RootKind.Controller)]
 	public Controller Controller { get; }
 
 	// 5
@@ -67,18 +67,18 @@ getter-only auto property that is inline-initialized with a new ``Tank`` instanc
 call to the property therefore returns the ``Tank`` instance automatically created during
 the construction of the ``Model`` instance.
 
-  The ``Tank`` property is marked with the ``[Root(Role.Environment)]`` attribute; the
+  The ``Tank`` property is marked with the ``[Root(RootKind.Plant)]`` attribute; the
   attribute can be applied to properties and fields of an ``IComponent``-implementing type
   as well as parameterless methods returning an ``IComponent``-implementing type. The
   attribute indicates to the S# runtime that the instance stored in the ``Tank`` property
-  is part of the analyzed system's [environment](Systematic Modeling of Safety-Critical
+  is part of the analyzed system's [plant](Systematic Modeling of Safety-Critical
   Systems).
 
 4. A property is declared that stores the model's ``Controller`` instance. No new instance
 is instantiated inline; instead, there is a constructor defined below that initializes the
 property. All reads of the property return the instance set in the constructor.
 
-  The ``Controller`` property is marked with the ``[Root(Role.System)]`` attribute. The
+  The ``Controller`` property is marked with the ``[Root(RootKind.Controller)]`` attribute. The
   attribute indicates to the S# runtime that the ``Controller`` property contains a
   component instance that is part of the system to be analyzed.
 
@@ -108,8 +108,8 @@ Using S# Models
 
 When a ``ModelBase`` instance is passed to S# for analysis, the root components are
 automatically determined based on the model's properties, fields, and methods marked with
-the ``Root`` attribute. **Root components marked with ``Role.Environment`` are always
-executed before roots marked with ``Role.System`` during analyses**. Be sure to
+the ``Root`` attribute. **Root components marked with ``Role.Plant`` are always
+executed before roots marked with ``Role.Controller`` during analyses**. Be sure to
 familiarize yourself with S#'s [model life-cycle](Model Life-Cycle) before attempting to
 analyze a model using [simulations](Simulations), general [model checking](Model
 Checking), or fully automated [safety analyses](Safety Analysis).

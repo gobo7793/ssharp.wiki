@@ -89,7 +89,7 @@ category.
 
  class Model : ModelBase
  {
- 	[Root(Role.Environment)]
+ 	[Root(RootKind.Controller)]
  	public C C = new C();
  }
 
