@@ -12,22 +12,30 @@ More details can be found in the Wiki's [fault modeling section](Fault Modeling)
 
 ## Environment Modeling
 
-The physical environment of a system represents those parts of the physical world that are
-indirectly influenced or observed by the system (usually via actuators and sensors), such
+Safety-critical systems typically follow the control-theoretical system partitioning into plants and controllers:
+The controllers constantly and continuously interact with their plants to prevent potentially bad plant behavior that might result in hazards.
+A controller internally has an implicit or explicit model of its plant, using sensors to predict and actuators to affect the plant's state and future behavior.
+Discrepancies can emerge between the controller's perceived plant state and the plant's actual state:
+Due to faults such as component failures or environmental disturbances, sensors can provide incorrect data or actuators can have unintended effects on the plant.
+Subsequently, the controller is likely to mispredict the plant's future behavior, omitting control actions or unknowingly issuing destructive actions that potentially result in hazards.
+Models of safety-critical systems must contain both plants and controllers in order to adequately represent such control failures for formal safety analyses.
+
+The plant(s) of safety-critical systems represent those parts of the physical world that are
+indirectly influenced or observed by the systems' controllers (usually via actuators and sensors), such
 as the tank of the [pressure tank case study](Pressure Tank Case Study). The physical
 environment is required for the correct specification of safety hazards, as hazards
-typically result from a discrepancy between the physical environment's actual state and
-the state as it is perceived by the system. In turn, these discrepancies occur either
-because of systematic design errors, that is, the system is functionally incorrect, or
+typically result from a discrepancy between the plants' actual states and
+the states as they are perceived by the controllers. In turn, these discrepancies occur either
+because of systematic design errors, that is, the controllers are functionally incorrect, or
 because of occurrences of one or more component faults.
 
 When modeling safety-critical systems, S#’s modeling methodology suggests to first
-identify the physical environment that the system is intended to indirectly observe and
+identify the plants that the controllers are intended to indirectly observe and
 influence. In particular, it must be possible to express the safety hazards that are to be
-analyzed (typically exclusively) in terms of the physical environment model. The next step
-consists of determining the sensors and actuators that are available to the system. Only
-then should the actual controller components of the system be modeled, which can be
-comprised of multiple subsystems of various kinds such as software components, hydraulic
+analyzed (typically exclusively) in terms of the plants. The next step
+consists of determining the sensors and actuators that are available to the controllers. Only
+then should the actual controller components be modeled, which can be
+comprised of multiple subcomponents of various kinds such as software components, hydraulic
 components, pneumatic components, etc. Faults are either modeled together with the
 individual components or they are added later in a separate step.
 
