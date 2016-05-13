@@ -10,7 +10,7 @@ well as their local effects on the affected components. Subsequently, formal ana
 techniques are able to reason about the system's global behavior in degraded situations.
 More details can be found in the Wiki's [fault modeling section](Fault Modeling).
 
-## Environment Modeling
+## Plants and Controllers
 
 Safety-critical systems typically follow the control-theoretical system partitioning into plants and controllers:
 The controllers constantly and continuously interact with their plants to prevent potentially bad plant behavior that might result in hazards.
