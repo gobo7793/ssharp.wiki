@@ -127,7 +127,7 @@ from consideration by the model checker for reasons of adequacy.
 Fault Modeling in S#
 ===================
 
-Being design for safety analyses, S# of course has first class support for modeling faults
+Being designed for safety analyses, S# of course has first class support for modeling faults
 and fault effects. It guarantees certain formal properties such as [conservative
 extension](Publications) in order to ensure adequacy of the safety analysis results that
 it computes. The following examples model the [pressure sensor's](Pressure Tank Case
