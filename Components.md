@@ -229,7 +229,7 @@ class C : Component
 ```
 
 The first two provided ports are declared as getter-only properties with an expression
-body (``P1``) or a statement body (``P2``). The third and fourth required ports are
+body (``P1``) or a statement body (``P2``). The third and fourth provided ports are
 declared as an auto-implemented property; the property implicitly declares an ``int`` state field and _two_
 provided ports, namely the getter ``int get_P3()`` and the setter ``void set_P3(int
 value)``. The fifth provided port is a method with an ``out`` parameter in addition to
