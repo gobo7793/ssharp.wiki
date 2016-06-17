@@ -74,8 +74,6 @@ purposes. The run time phase is divided into multiple separate steps:
 During the model initialization step, arbitrary C# code is executed that does not interact
 with S# other than by instantiating ``Component`` instances and a ``ModelBase`` instance.
 Constructors of the ``Component`` instances are executed. The
-``Component.CreateBindings()`` method is executed in this step for all ``Component``
-instances.
 
 **Caution:** Nondeterminism via any of the ``Choose`` functions is not supported at this stage.
 
@@ -126,9 +124,7 @@ computation.
 initial states computation.
 
 **Caution:** Note that no port bindings should ever be established in ``Component.Initialize()`` as
-only one copy will see the new bindings when model checking. Use the
-``Component.CreateBindings()`` method instead that is executed during the model
-initialization step.
+only one copy will see the new bindings when model checking. 
 
 #### Model Stepping
 
