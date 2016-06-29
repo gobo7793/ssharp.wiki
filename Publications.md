@@ -21,7 +21,7 @@ Publications about S#
   system.
 
 - [Habermaier, A., Leupolz, J., Reif, W.: Executable Specifications of
-Safety-Critical Systems with S # . In: Dependable Control of Discrete Systems,
+Safety-Critical Systems with S# . In: Dependable Control of Discrete Systems,
 pp. 60–65. IFAC (2015)](http://dx.doi.org/10.1016/j.ifacol.2015.06.471)
 
   _Abstract_: Model-based safety analysis techniques use formal methods to rigorously
