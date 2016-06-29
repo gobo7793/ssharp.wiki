@@ -1,11 +1,13 @@
+The S# version of the case study can be found [here](https://github.com/isse-augsburg/ssharp/tree/master/Models/Production%20Cell).
+
 ## Prerequisites
 
 In order to analyze the case study, you must have the [MiniZinc](http://www.minizinc.org/) constraint solver installed. Additionally,
 the path to ``MiniZinc.exe`` must be added to your system's ``PATH`` environment variable.
 
-![Schematic Overview of the Metamodel for Self-Organizing Resource Flow Systems](https://github.com/isse-augsburg/ssharp/wiki/Images/ODP.png)
-
 ## Description
+
+![Schematic Overview of the Metamodel for Self-Organizing Resource Flow Systems](https://github.com/isse-augsburg/ssharp/wiki/Images/ODP.png)
 
 The self-organizing production cell is an instance of the system class of self-organizing resource-flow systems for which the metamodel shown above exists.
 The self-organizing production cell consists of robots and carts, both of which are ``Agents`` monitored by the ``Observer/Controller``. 
