@@ -7,6 +7,8 @@ vehicles are required by law to drive on the right lane and thus a collision sho
 happen, in reality such laws get ignored occasionally, necessitating a height control in
 front of the tunnel.
 
+The S# version of the case study can be found [here](https://github.com/isse-augsburg/ssharp/tree/master/Models/Height%20Control).
+
 ## Description
 
 The following figure shows a schematic overview of the height control and the road layout.
