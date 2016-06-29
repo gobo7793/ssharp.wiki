@@ -4,6 +4,8 @@ the running example throughout this wiki. In order to make the running example a
 as possible while still retaining the original idea of the system, the electronic control
 system of the original version is replaced by a software-based controller.
 
+The S# version of the case study can be found [here](https://github.com/isse-augsburg/ssharp/tree/master/Models/Pressure%20Tank).
+
 ## Description
 
 The following figure shows a schematic overview of the case study: The fluid contained in
