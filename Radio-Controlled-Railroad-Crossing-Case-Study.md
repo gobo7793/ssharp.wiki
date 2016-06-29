@@ -8,6 +8,8 @@ a single crossing with a single track only. The case study shows how systematic
 tool-supported modeling increases the comprehensibility and therefore the adequacy of the
 models as well as the analysis results.
 
+The S# version of the case study can be found [here](https://github.com/isse-augsburg/ssharp/tree/master/Models/Railroad%20Crossing).
+
 ## Description
 
 The radio-controlled railroad crossing replaces many of the sensors and signals traditionally
