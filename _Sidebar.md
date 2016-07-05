@@ -11,7 +11,8 @@ Get Started
 - [Railroad Crossing](Radio-Controlled Railroad Crossing Case Study)
 - [Height Control](Height Control Case Study)
 - [Hemodialysis Machine](Hemodialysis Machine Case Study)
-- [Production Cell](Production Cell Case Study)
+- [Robot Cell](Robot Cell Case Study)
+- [Pill Production](Pill Production Case Study)
 
 ## Modeling
 - [Systematic Modeling](Systematic Modeling of Safety-Critical Systems)
