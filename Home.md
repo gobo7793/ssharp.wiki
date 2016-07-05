@@ -24,7 +24,8 @@ running example used throughout the Wiki.
 - [Radio-Controlled Railroad Crossing](Radio-Controlled Railroad Crossing Case Study)
 - [Height Control](Height Control Case Study)
 - [Hemodialysis Machine](Hemodialysis Machine Case Study)
-- [Production Cell](Production Cell Case Study)
+- [Robot Cell](Robot Cell Case Study)
+- [Pill Production](Pill Production Case Study)
 
 Systematic Modeling of Safety-Critical Systems with S#
 ======================================================
