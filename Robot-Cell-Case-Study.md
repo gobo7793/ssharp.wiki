@@ -1,4 +1,4 @@
-The S# version of the case study can be found [here](https://github.com/isse-augsburg/ssharp/tree/master/Models/Production%20Cell).
+The S# version of the case study can be found [here](https://github.com/isse-augsburg/ssharp/tree/master/Models/Robot%20Cell).
 
 ## Prerequisites
 
