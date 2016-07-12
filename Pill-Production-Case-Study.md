@@ -6,7 +6,7 @@ The S# version of the case study can be found [here](https://github.com/isse-aug
 The system produces personalized pills. To this end, three kinds of production stations process pill containers:
 There are stations that load empty pill containers on the conveyor belts connecting the stations, stations that dispense different ingredients (red, blue and yellow particulate) and stations that remove processed pill containers from the system and palletize them. Different recipes specify the personalized composition of the pills. For each recipe, an `Observer/Controller` mechanism finds a sequence of connected stations that is capable of processing pill containers according to the recipe and instructs these stations to do so.
 
-![class diagram](https://github.com/maul-esel/ssharp/wiki/Images/class_diagram.png)
+![class diagram](https://github.com/isse-augsburg/ssharp/wiki/Images/class_diagram.png)
 
 As the class diagram shows, the model is based on the *Organic Design Pattern*, a design pattern for self-organizing resource-flow systems. The production stations are *agents*, processing *resources* (the pill containers) as specified by their allocated *Roles*. The `Produce` capability consists of loading pill containers on a conveyor belt, `Process` describes the addition of a certain amount of the specified ingredient to a pill container, and `Consume` represents the palletization of the processed containers.
 
