@@ -2,9 +2,6 @@ The following lists contain a selection of peer-reviewed publications by the [In
 for Software & Systems Engineering (ISSE)](http://www.isse.de) that are relevant in the
 context of model-based safety analysis in general and S# in particular.
 
-Publications about S#
----------------------
-
 - To Appear: Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
 Analysis Efficiency for Self-Organising Systems__. In Self-Adaptive and Self-Organizing
 Systems Workshops. IEEE, 2016.
