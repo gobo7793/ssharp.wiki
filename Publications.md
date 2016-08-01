@@ -5,7 +5,74 @@ context of model-based safety analysis in general and S# in particular.
 Publications about S#
 ---------------------
 
-- [Habermaier, A., Eberhardinger, B., Seebach, H., Leupolz, J., Reif, W.: Runtime Model-Based Safety Analysis of Self-Organizing Systems with S#. In: Self-Adaptive and Self-Organizing Systems Workshops (2015)](http://dx.doi.org/10.1109/SASOW.2015.26)
+- To Appear: Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
+Analysis Efficiency for Self-Organising Systems__. In Self-Adaptive and Self-Organizing
+Systems Workshops. IEEE, 2016.
+
+    _Abstract_: Self-organising resource-flow systems typically have
+a high tolerance for component faults: When a component fails,
+the system can use another component of the same type instead.
+However, this redundancy is eventually exhausted: If enough
+components fail, they can no longer be replaced and the system
+ceases to function. An analysis of these self-organisation limits
+is essential to assess the system’s safety but difficult to perform
+at design time because the system’s structure and behaviour are
+hard to predict. By contrast, runtime analyses are subject to high
+performance demands. This paper presents several techniques
+that significantly reduce analysis time in order to facilitate safety
+analyses at runtime. We model a self-organising system producing
+personalised medicine and use it to evaluate these techniques.
+
+- To Appear: Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Unified Simulation, Visualization, and
+Formal Analysis of Safety-Critical Systems with S#__. In FMICS-AVoCS 2016. Springer, 2016.
+
+    _Abstract_: We give an overview of the S# (pronounced "safety sharp") framework
+for rigorous, model-based analysis of safety-critical systems. We introduce S#’s
+expressive modeling language based on the C# programming language, showing
+how S#’s fault modeling and flexible model composition capabilities can be
+used to model a case study from the transportation sector with multiple design
+variants. Fully automated formal safety analyses are conducted for the case study
+using the explicit-state model checker LTSmin. Analysis efficiency is evaluated in
+comparison with other safety analysis tools and model checkers.
+
+- To Appear:  Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Fault-Aware Modeling and Specification
+for Efficient Formal Safety Analysis__. In FMICS-AVoCS 2016. Springer, 2016.
+
+    _Abstract_:  Deductive Cause Consequence Analysis (DCCA ) is a model checking-
+based safety analysis technique that determines all combinations of faults potentially causing a hazard. This paper introduces a new fault modeling and specification approach for safety-critical systems based on the concept of fault activations
+that decreases explicit-state model checking and safety analysis times by up to
+three orders of magnitude. We augment Kripke structures and LTL with fault
+activations and show how standard model checkers can be used for analysis. Additionally, we present conceptual changes to DCCA that improve efficiency and
+usability. We evaluate our work using our safety analysis tool S# ("safety sharp").
+
+- To Appear: Leupolz, J., Habermaier, A., Reif, W.: __Safety Analysis of a Hemodialysis Machine with
+S#__. In EuroAsiaSPI. Springer, 2016.
+
+    _Abstract_: This paper reports our experiences of applying S# ("safety sharp") to model and analyze the
+case study "hemodialysis machine". The S# safety analysis approach focuses on the question
+what happens if we place a controller with correct software into an unreliable environment. To
+answer that question, the S# toolchain natively supports the Deductive Cause Consequence
+Analysis (DCCA), a fully automatic model checking-based safety analysis technique that determines all sets of component faults with the potential of causing a system hazard. To
+demonstrate our approach we created a model with a simplified controller of the hemodialysis
+machine and relevant parts of its environment and performed a safety analysis using DCCA .
+
+- To Appear: Eberhardinger, B., Habermaier, A., Seebach, H., Reif, W.: __Back-to-Back Testing of
+Self-Organization Mechanisms__. In ICTSS 2016. Springer, 2016.
+
+    _Abstract_: When developing SO mechanisms, mapping requirements to actual
+designs and implementations demands a lot of expertise. Among other things,
+it is important to define the right degree of freedom for the system that allows
+for self-organization. Back-to-back testing supports this hard engineering task by
+an adequate testing method helping to reveal failures in this design and implementation procedure. Within this paper we propose a model-based approach for
+back-to-back testing. The approach is built on top of the S# framework and integrated into the Visual Studio development environment, enabling the creation of
+executable test models with comprehensive tooling support for model debugging.
+By applying the concepts to a self-organizing production cell, we show how it is
+used to fully automatically reveal faults of a SO mechanism.
+
+- To Appear: Eberhardinger B., Habermaier, A., Hoffmann, A., Poeppel, A., Reif, W.: __Toward Integrated Analysis & Testing of Component-Based, Adaptive Robot Systems__. In Verification and
+Validation of Adaptive Software Systems. IEEE, 2016.
+
+- [Habermaier, A., Eberhardinger, B., Seebach, H., Leupolz, J., Reif, W.: __Runtime Model-Based Safety Analysis of Self-Organizing Systems with S#__. In: Self-Adaptive and Self-Organizing Systems Workshops, 2015](http://dx.doi.org/10.1109/SASOW.2015.26)
 
   _Abstract_: Self-organizing systems present a challenge for model-based safety analysis
   techniques: At design time, the potential system configurations are unknown, making it
@@ -20,9 +87,9 @@ Publications about S#
   production cell, assessing the self-organization's impact on the overall safety of the
   system.
 
-- [Habermaier, A., Leupolz, J., Reif, W.: Executable Specifications of
-Safety-Critical Systems with S# . In: Dependable Control of Discrete Systems,
-pp. 60–65. IFAC (2015)](http://dx.doi.org/10.1016/j.ifacol.2015.06.471)
+- [Habermaier, A., Leupolz, J., Reif, W.: __Executable Specifications of
+Safety-Critical Systems with S#__. In: Dependable Control of Discrete Systems,
+pp. 60–65. IFAC, 2015](http://dx.doi.org/10.1016/j.ifacol.2015.06.471)
 
   _Abstract_: Model-based safety analysis techniques use formal methods to rigorously
   assess the risks associated with safety-critical systems. The adequacy of the results
@@ -33,36 +100,3 @@ pp. 60–65. IFAC (2015)](http://dx.doi.org/10.1016/j.ifacol.2015.06.471)
   and formal analysis of safety-critical systems. This paper shows how S# facilitates and
   improves model simulation, debugging, and testing during all stages of the development
   of such systems.
-
-## Other Relevant Publications
-
-- [A. Habermaier, M. Güdemann, F. Ortmeier, W. Reif, and G. Schellhorn. The ForMoSA
-Approach to Qualitative and Quantitative Model-Based Safety Analysis. In Railway
-Safety, Reliability, and Security, pages 65–114. IGI Global, 2012.](http://www.igi-global.com/chapter/formosa-approach-qualitative-quantitative-model/66668)
-
-  _Abstract_: This chapter presents ForMoSA (FORmal MOdels and Safety Analysis), an
-  integrated approach for the safety assessment of safety-critical embedded systems. The
-  approach brings together the best of engineering practice, formal methods, and
-  mathematics: traditional safety analysis, temporal logics and verification, as well as
-  statistics and optimization. These three orthogonal techniques cover three different
-  aspects of safety: fault tolerance, functional correctness, and quantitative analysis.
-  The ForMoSA approach combines these techniques to assess system safety in a structured
-  and formal way. Furthermore, the tight combination of methods from different analysis
-  domains results in mutual benefits. The combined approach yields results which cannot be
-  produced by any single technique on its own. The methodology was applied to several case
-  studies from different industrial domains. One of them is an autonomous control of level
-  crossings using radio-based communication, which is used in this chapter to describe the
-  individual steps of the ForMoSA methodology.
-
-- [Ortmeier, F., Reif, W., Schellhorn, G.: Deductive Cause-Consequence Analysis (DCCA). In:
-Proc. 16 th IFAC World Congress. Elsevier (2006)](http://www.isse.uni-augsburg.de/publications/reif/2005-dcca_ifac/)
-
-  _Abstract_: In this paper we present a new form of formal safety analysis: deductive
-  cause-consequence analysis (DCCA). Deductive Cause-Consequence Analysis is a way to use
-  formal methods for safety analysis. It substitutes error-prone informal reasoning by
-  mathematical proofs. DCCA allows to rigorously prove whether a failure on component
-  level is the cause for system failure or not. DCCA is a formal generalization of the two
-  most common safety analysis techniques: failure modes and effects analysis (FMEA) and
-  fault tree analysis (FTA). We apply the method to a real world case study: the height
-  control in the Elbe-tunnel in Hamburg. This shows how formal safety analysis with DCCA
-  helps identifying design flaws and weaknesses in a real-world industrial system.
