@@ -4,7 +4,7 @@ context of model-based safety analysis with S#.
 
 - To Appear: Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
 Analysis Efficiency for Self-Organising Systems__. In Self-Adaptive and Self-Organizing
-Systems Workshops. IEEE, 2016.
+Systems Workshops. IEEE, 2016
 
     _Abstract_: Self-organising resource-flow systems typically have
 a high tolerance for component faults: When a component fails,
@@ -20,8 +20,8 @@ that significantly reduce analysis time in order to facilitate safety
 analyses at runtime. We model a self-organising system producing
 personalised medicine and use it to evaluate these techniques.
 
-- To Appear: Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Unified Simulation, Visualization, and
-Formal Analysis of Safety-Critical Systems with S#__. In FMICS-AVoCS 2016. Springer, 2016.
+- [Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Unified Simulation, Visualization, and
+Formal Analysis of Safety-Critical Systems with S#__. In FMICS-AVoCS 2016. Springer, 2016](http://dx.doi.org/10.1007/978-3-319-45943-1_11)
 
     _Abstract_: We give an overview of the S# (pronounced "safety sharp") framework
 for rigorous, model-based analysis of safety-critical systems. We introduce S#’s
@@ -32,8 +32,8 @@ variants. Fully automated formal safety analyses are conducted for the case stud
 using the explicit-state model checker LTSmin. Analysis efficiency is evaluated in
 comparison with other safety analysis tools and model checkers.
 
-- To Appear:  Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Fault-Aware Modeling and Specification
-for Efficient Formal Safety Analysis__. In FMICS-AVoCS 2016. Springer, 2016.
+- [Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Fault-Aware Modeling and Specification
+for Efficient Formal Safety Analysis__. In FMICS-AVoCS 2016. Springer, 2016](http://dx.doi.org/10.1007/978-3-319-45943-1_7)
 
     _Abstract_:  Deductive Cause Consequence Analysis (DCCA ) is a model checking-
 based safety analysis technique that determines all combinations of faults potentially causing a hazard. This paper introduces a new fault modeling and specification approach for safety-critical systems based on the concept of fault activations
@@ -43,7 +43,7 @@ activations and show how standard model checkers can be used for analysis. Addit
 usability. We evaluate our work using our safety analysis tool S# ("safety sharp").
 
 - To Appear: Leupolz, J., Habermaier, A., Reif, W.: __Safety Analysis of a Hemodialysis Machine with
-S#__. In EuroAsiaSPI. Springer, 2016.
+S#__. In EuroAsiaSPI. Springer, 2016
 
     _Abstract_: This paper reports our experiences of applying S# ("safety sharp") to model and analyze the
 case study "hemodialysis machine". The S# safety analysis approach focuses on the question
@@ -53,8 +53,8 @@ Analysis (DCCA), a fully automatic model checking-based safety analysis techniqu
 demonstrate our approach we created a model with a simplified controller of the hemodialysis
 machine and relevant parts of its environment and performed a safety analysis using DCCA .
 
-- To Appear: Eberhardinger, B., Habermaier, A., Seebach, H., Reif, W.: __Back-to-Back Testing of
-Self-Organization Mechanisms__. In ICTSS 2016. Springer, 2016.
+- [Eberhardinger, B., Habermaier, A., Seebach, H., Reif, W.: __Back-to-Back Testing of
+Self-Organization Mechanisms__. In ICTSS 2016. Springer, 2016](http://dx.doi.org/10.1007/978-3-319-47443-4_2)
 
     _Abstract_: When developing SO mechanisms, mapping requirements to actual
 designs and implementations demands a lot of expertise. Among other things,
@@ -66,8 +66,8 @@ executable test models with comprehensive tooling support for model debugging.
 By applying the concepts to a self-organizing production cell, we show how it is
 used to fully automatically reveal faults of a SO mechanism.
 
-- To Appear: Eberhardinger B., Habermaier, A., Hoffmann, A., Poeppel, A., Reif, W.: __Toward Integrated Analysis & Testing of Component-Based, Adaptive Robot Systems__. In Verification and
-Validation of Adaptive Software Systems. IEEE, 2016.
+- [Eberhardinger B., Habermaier, A., Hoffmann, A., Poeppel, A., Reif, W.: __Toward Integrated Analysis & Testing of Component-Based, Adaptive Robot Systems__. In Verification and
+Validation of Adaptive Software Systems. IEEE, 2016](http://dx.doi.org/10.1109/QRS-C.2016.45)
 
 - [Habermaier, A., Eberhardinger, B., Seebach, H., Leupolz, J., Reif, W.: __Runtime Model-Based Safety Analysis of Self-Organizing Systems with S#__. In: Self-Adaptive and Self-Organizing Systems Workshops, 2015](http://dx.doi.org/10.1109/SASOW.2015.26)
 
