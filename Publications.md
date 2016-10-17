@@ -20,7 +20,7 @@ that significantly reduce analysis time in order to facilitate safety
 analyses at runtime. We model a self-organising system producing
 personalised medicine and use it to evaluate these techniques.
 
-- [Habermaier, A., Knapp, A., Leupolz, J., Reif, W.: __Unified Simulation, Visualization, and
+- [Habermaier, A., Leupolz, J., Reif, W.: __Unified Simulation, Visualization, and
 Formal Analysis of Safety-Critical Systems with S#__. In FMICS-AVoCS 2016. Springer, 2016](http://dx.doi.org/10.1007/978-3-319-45943-1_11)
 
     _Abstract_: We give an overview of the S# (pronounced "safety sharp") framework
