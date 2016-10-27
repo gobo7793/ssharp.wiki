@@ -109,7 +109,7 @@ class C : Component
 
     public C(int upperBound)
     {
-        Range.Restrict(_count, 0, upperBound, OverflowBehavior.Clamp);
+        Range.Restrict(() => _count, 0, upperBound, OverflowBehavior.Clamp);
     }
 }
 ```
