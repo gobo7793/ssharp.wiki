@@ -26,6 +26,7 @@ running example used throughout the Wiki.
 - [Hemodialysis Machine](Hemodialysis Machine Case Study)
 - [Robot Cell](Robot Cell Case Study)
 - [Pill Production](Pill Production Case Study)
+- [ZNN System](ZNN System Case Study)
 
 Systematic Modeling of Safety-Critical Systems with S#
 ======================================================
