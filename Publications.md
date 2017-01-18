@@ -2,6 +2,17 @@ The following lists contain a selection of peer-reviewed publications written by
 for Software & Systems Engineering (ISSE)](http://www.isse.de) in the
 context of model-based safety analysis with S#.
 
+## 2017
+
+- [Habermaier, A.: __Design Time and Run Time Formal Safety Analysis using Executable Models__. PhD thesis](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/3883)
+
+  _Abstract_: The contribution of this thesis is a systematic design time and run time modeling and analysis approach for safety-critical systems based on formal methods and executable models. Its main achievements are threefold: 
+Firstly, a systematic modeling approach and the executable modeling language S# are introduced.
+Secondly, a safety analysis technique based on explicit-state model checking and its formal foundations are defined, increasing analysis efficiency and practical usability compared to alternative techniques.
+Thirdly, a unified model execution and analysis approach is used to simulate and visualize S# models and to systematically conduct design time and run time safety analyses for them with consistent semantics. The contributions are evaluated using different case studies from multiple application domains.
+
+## 2016
+
 - To Appear: Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
 Analysis Efficiency for Self-Organising Systems__. In Self-Adaptive and Self-Organizing
 Systems Workshops. IEEE, 2016
@@ -68,6 +79,9 @@ used to fully automatically reveal faults of a SO mechanism.
 
 - [Eberhardinger B., Habermaier, A., Hoffmann, A., Poeppel, A., Reif, W.: __Toward Integrated Analysis & Testing of Component-Based, Adaptive Robot Systems__. In Verification and
 Validation of Adaptive Software Systems. IEEE, 2016](http://dx.doi.org/10.1109/QRS-C.2016.45)
+
+## 2015
+
 
 - [Habermaier, A., Eberhardinger, B., Seebach, H., Leupolz, J., Reif, W.: __Runtime Model-Based Safety Analysis of Self-Organizing Systems with S#__. In: Self-Adaptive and Self-Organizing Systems Workshops, 2015](http://dx.doi.org/10.1109/SASOW.2015.26)
 
