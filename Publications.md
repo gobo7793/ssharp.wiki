@@ -4,12 +4,14 @@ context of model-based safety analysis with S#.
 
 ## 2017
 
-- [Habermaier, A.: __Design Time and Run Time Formal Safety Analysis using Executable Models__. PhD thesis](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/3883)
+- [Habermaier, A.: __Design Time and Run Time Formal Safety Analysis using Executable Models__. PhD thesis. OPUS Augsburg, 2017](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/3883)
 
   _Abstract_: The contribution of this thesis is a systematic design time and run time modeling and analysis approach for safety-critical systems based on formal methods and executable models. Its main achievements are threefold: 
 Firstly, a systematic modeling approach and the executable modeling language S# are introduced.
 Secondly, a safety analysis technique based on explicit-state model checking and its formal foundations are defined, increasing analysis efficiency and practical usability compared to alternative techniques.
 Thirdly, a unified model execution and analysis approach is used to simulate and visualize S# models and to systematically conduct design time and run time safety analyses for them with consistent semantics. The contributions are evaluated using different case studies from multiple application domains.
+
+[comment]: # (Alternative link http://d-nb.info/1123503796/34)
 
 ## 2016
 
