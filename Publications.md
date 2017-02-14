@@ -55,8 +55,8 @@ three orders of magnitude. We augment Kripke structures and LTL with fault
 activations and show how standard model checkers can be used for analysis. Additionally, we present conceptual changes to DCCA that improve efficiency and
 usability. We evaluate our work using our safety analysis tool S# ("safety sharp").
 
-- To Appear: Leupolz, J., Habermaier, A., Reif, W.: __Safety Analysis of a Hemodialysis Machine with
-S#__. In EuroAsiaSPI. Springer, 2016
+- Leupolz, J., Habermaier, A., Reif, W.: __Safety Analysis of a Hemodialysis Machine with
+S#__. In EuroAsiaSPI 2016 Industrial Proceedings. Whitebox, 2016. [slides](http://2017.eurospi.net/images/EuroSPI2016/ppt/leupolz_eurospi2016.pdf)
 
     _Abstract_: This paper reports our experiences of applying S# ("safety sharp") to model and analyze the
 case study "hemodialysis machine". The S# safety analysis approach focuses on the question
