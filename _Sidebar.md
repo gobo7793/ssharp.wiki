@@ -2,7 +2,7 @@ Get Started
 --------------------------
 - [Overview](Overview)
 - [Prerequisites](Prerequisites)
-- [Installation and Setup](Installation and Setup)
+- [Installation-and-Setup](Installation-and-Setup)
 - [Publications](Publications)
 - [Related Work and Tools](Related Work and Tools)
 
