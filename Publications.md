@@ -15,9 +15,9 @@ Thirdly, a unified model execution and analysis approach is used to simulate and
 
 ## 2016
 
-- To Appear: Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
+- [Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
 Analysis Efficiency for Self-Organising Systems__. In Self-Adaptive and Self-Organizing
-Systems Workshops. IEEE, 2016
+Systems Workshops. IEEE, 2016](https://dx.doi.org/10.1109/FAS-W.2016.37)
 
     _Abstract_: Self-organising resource-flow systems typically have
 a high tolerance for component faults: When a component fails,
