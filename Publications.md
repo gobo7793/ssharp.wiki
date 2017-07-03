@@ -4,6 +4,9 @@ context of model-based safety analysis with S#.
 
 ## 2017
 
+- Leupolz, J., Knapp, A., Habermaier, A., Reif, W.: __Qualitative and Quantitative Analysis of Safety-Critical Systems with S#__ To appear.
+[(Evaluation results)](https://github.com/isse-augsburg/ssharp/raw/evaluations-2017-Jul-sttt/Benchmark/STTT-Evaluation-Results.7z)
+
 - [Habermaier, A.: __Design Time and Run Time Formal Safety Analysis using Executable Models__. PhD thesis. OPUS Augsburg, 2017](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/3883)
 
   _Abstract_: The contribution of this thesis is a systematic design time and run time modeling and analysis approach for safety-critical systems based on formal methods and executable models. Its main achievements are threefold: 
