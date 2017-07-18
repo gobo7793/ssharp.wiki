@@ -4,7 +4,7 @@ context of model-based safety analysis with S#.
 
 ## 2017
 
-- [Leupolz, J., Knapp, A., Habermaier, A., Reif, W.: __Qualitative and Quantitative Analysis of Safety-Critical Systems with S#__. In International Journal on Software Tools for Technology Transfer. Springer, to appear, 2017](dx.doi.org/10.1007/s10009-017-0464-3)
+- [Leupolz, J., Knapp, A., Habermaier, A., Reif, W.: __Qualitative and Quantitative Analysis of Safety-Critical Systems with S#__. In International Journal on Software Tools for Technology Transfer. Springer, 2017](dx.doi.org/10.1007/s10009-017-0464-3)
 ([Evaluation results](https://github.com/isse-augsburg/ssharp/raw/evaluations-2017-Jul-sttt/Benchmark/STTT-Evaluation-Results.7z), [view only](https://link.springer.com/epdf/10.1007/s10009-017-0464-3?author_access_token=Pzp3gN3H8OadFP1W5f6D-ve4RwlQNchNByi7wbcMAY646vgPYBpehpKgviF6BLcoiIFqyB_GuwUVOT1HAmkBLX6VX99FCsJedrZJa5431Hzi6NA-vXIORqrUUrcQ1ehu3h0QT8ZTOJ1CMrfE77p8bA%3D%3D))
 
   _Abstract_: We give an overview of the S# (pronounced “safety sharp”) framework for rigorous, model-based analysis of safety-critical systems. We introduce S#’s expressive modeling language based on the C# programming language, showing how S#’s fault modeling and flexible model composition capabilities can be used to model a case study from the transportation sector with multiple design variants. A formal semantics for executable probabilistic models is given. Fully automated qualitative and quantitative safety analyses are conducted for the case study using algorithms of the model checkers LTSmin and MRMC. The results of the quantitative analyses are discussed in comparison to results obtained by using traditional techniques.
