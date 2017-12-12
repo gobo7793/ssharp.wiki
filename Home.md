@@ -9,9 +9,9 @@ explains how S# is installed and run, and what its hardware and software
 
 - [Overview](Overview)
 - [Prerequisites](Prerequisites)
-- [Installation and Setup](Installation and Setup)
+- [Installation and Setup](Installation-and-Setup)
 - [Publications](Publications)
-- [Related Work and Tools](Related Work and Tools)
+- [Related Work and Tools](Related-Work-and-Tools)
 
 Case Studies Modeled and Analyzed with S#
 =========================================
@@ -20,13 +20,13 @@ There are several case studies in the S# repository that are used to design and 
 S#'s modeling and analysis features. The [pressure tank](Pressure Tank Case Study) is the
 running example used throughout the Wiki.
 
-- [Pressure Tank](Pressure Tank Case Study)
-- [Radio-Controlled Railroad Crossing](Radio-Controlled Railroad Crossing Case Study)
-- [Height Control](Height Control Case Study)
-- [Hemodialysis Machine](Hemodialysis Machine Case Study)
-- [Robot Cell](Robot Cell Case Study)
-- [Pill Production](Pill Production Case Study)
-- [ZNN System](ZNN System Case Study)
+- [Pressure Tank](Pressure-Tank-Case-Study)
+- [Radio-Controlled Railroad Crossing](Radio-Controlled-Railroad-Crossing-Case-Study)
+- [Height Control](Height-Control-Case-Study)
+- [Hemodialysis Machine](Hemodialysis-Machine-Case-Study)
+- [Robot Cell](Robot-Cell-Case-Study)
+- [Pill Production](Pill-Production-Case-Study)
+- [ZNN System](ZNN-System-Case-Study)
 
 Systematic Modeling of Safety-Critical Systems with S#
 ======================================================
@@ -40,9 +40,9 @@ blocks representing actual system [components](Components). [Faults](Fault Model
 obviously an important concept in the context of safety analysis, can be conveniently
 modeled. [Models](Models) are modular and can be flexibly composed.
 
-- [Systematic Modeling](Systematic Modeling of Safety-Critical Systems)
+- [Systematic Modeling](Systematic-Modeling-of-Safety-Critical-Systems)
 - [Components](Components)
-- [Fault Modeling](Fault Modeling)
+- [Fault Modeling](Fault-Modeling)
 - [Models](Models)
 
 Analyzing Safety-Critical Systems with S#
@@ -56,7 +56,7 @@ for model development and analysis; in particular, models can be debugged even w
 checking. Automated [safety analyses](Safety Analysis) and model checking in general are
 highly efficient even despite the high level of expressiveness of S#'s modeling language.
 
-- [Model Life-Cycle](Model Life-Cycle)
-- [Model Checking](Model Checking)
-- [Safety Analysis](Safety Analysis)
+- [Model Life-Cycle](Model-Life-Cycle)
+- [Model Checking](Model-Checking)
+- [Safety Analysis](Safety-Analysis)
 - [Simulations](Simulations)

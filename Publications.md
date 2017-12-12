@@ -2,9 +2,27 @@ The following lists contain a selection of peer-reviewed publications written by
 for Software & Systems Engineering (ISSE)](http://www.isse.de) in the
 context of model-based safety analysis with S#.
 
-- To Appear: Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
+## 2017
+
+- [Leupolz, J., Knapp, A., Habermaier, A., Reif, W.: __Qualitative and Quantitative Analysis of Safety-Critical Systems with S#__. In International Journal on Software Tools for Technology Transfer. Springer, 2017](https://dx.doi.org/10.1007/s10009-017-0464-3)
+([Evaluation results](https://github.com/isse-augsburg/ssharp/raw/evaluations-2017-Jul-sttt/Benchmark/STTT-Evaluation-Results.7z), [view only](https://link.springer.com/epdf/10.1007/s10009-017-0464-3?author_access_token=Pzp3gN3H8OadFP1W5f6D-ve4RwlQNchNByi7wbcMAY646vgPYBpehpKgviF6BLcoiIFqyB_GuwUVOT1HAmkBLX6VX99FCsJedrZJa5431Hzi6NA-vXIORqrUUrcQ1ehu3h0QT8ZTOJ1CMrfE77p8bA%3D%3D))
+
+  _Abstract_: We give an overview of the S# (pronounced “safety sharp”) framework for rigorous, model-based analysis of safety-critical systems. We introduce S#’s expressive modeling language based on the C# programming language, showing how S#’s fault modeling and flexible model composition capabilities can be used to model a case study from the transportation sector with multiple design variants. A formal semantics for executable probabilistic models is given. Fully automated qualitative and quantitative safety analyses are conducted for the case study using algorithms of the model checkers LTSmin and MRMC. The results of the quantitative analyses are discussed in comparison to results obtained by using traditional techniques.
+
+- [Habermaier, A.: __Design Time and Run Time Formal Safety Analysis using Executable Models__. PhD thesis. OPUS Augsburg, 2017](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/3883)
+
+  _Abstract_: The contribution of this thesis is a systematic design time and run time modeling and analysis approach for safety-critical systems based on formal methods and executable models. Its main achievements are threefold: 
+Firstly, a systematic modeling approach and the executable modeling language S# are introduced.
+Secondly, a safety analysis technique based on explicit-state model checking and its formal foundations are defined, increasing analysis efficiency and practical usability compared to alternative techniques.
+Thirdly, a unified model execution and analysis approach is used to simulate and visualize S# models and to systematically conduct design time and run time safety analyses for them with consistent semantics. The contributions are evaluated using different case studies from multiple application domains.
+
+[comment]: # (Alternative link http://d-nb.info/1123503796/34)
+
+## 2016
+
+- [Klumpp, D., Habermaier, A., Eberhardinger, B., Seebach, H.: __Optimising Runtime Safety
 Analysis Efficiency for Self-Organising Systems__. In Self-Adaptive and Self-Organizing
-Systems Workshops. IEEE, 2016
+Systems Workshops. IEEE, 2016](https://dx.doi.org/10.1109/FAS-W.2016.37)
 
     _Abstract_: Self-organising resource-flow systems typically have
 a high tolerance for component faults: When a component fails,
@@ -42,8 +60,8 @@ three orders of magnitude. We augment Kripke structures and LTL with fault
 activations and show how standard model checkers can be used for analysis. Additionally, we present conceptual changes to DCCA that improve efficiency and
 usability. We evaluate our work using our safety analysis tool S# ("safety sharp").
 
-- To Appear: Leupolz, J., Habermaier, A., Reif, W.: __Safety Analysis of a Hemodialysis Machine with
-S#__. In EuroAsiaSPI. Springer, 2016
+- Leupolz, J., Habermaier, A., Reif, W.: __Safety Analysis of a Hemodialysis Machine with
+S#__. In EuroAsiaSPI 2016 Industrial Proceedings. Whitebox, 2016. [slides](http://2017.eurospi.net/images/EuroSPI2016/ppt/leupolz_eurospi2016.pdf)
 
     _Abstract_: This paper reports our experiences of applying S# ("safety sharp") to model and analyze the
 case study "hemodialysis machine". The S# safety analysis approach focuses on the question
@@ -68,6 +86,9 @@ used to fully automatically reveal faults of a SO mechanism.
 
 - [Eberhardinger B., Habermaier, A., Hoffmann, A., Poeppel, A., Reif, W.: __Toward Integrated Analysis & Testing of Component-Based, Adaptive Robot Systems__. In Verification and
 Validation of Adaptive Software Systems. IEEE, 2016](http://dx.doi.org/10.1109/QRS-C.2016.45)
+
+## 2015
+
 
 - [Habermaier, A., Eberhardinger, B., Seebach, H., Leupolz, J., Reif, W.: __Runtime Model-Based Safety Analysis of Self-Organizing Systems with S#__. In: Self-Adaptive and Self-Organizing Systems Workshops, 2015](http://dx.doi.org/10.1109/SASOW.2015.26)
 
