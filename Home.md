@@ -2,10 +2,10 @@ Get Started with S#
 =======================
 
 To get started with S#, read the [overview](Overview) that gives an introduction to S#,
-its design goals and supported features. [Installation and setup](Installation and Setup)
+its design goals and supported features. [Installation and setup](Installation-and-Setup)
 explains how S# is installed and run, and what its hardware and software
 [requirements](Prerequisites) are. Our S#-related [publications](Publications) and
-[related work and tools](Related Work and Tools) are listed as well.
+[related work and tools](Related-Work-and-Tools) are listed as well.
 
 - [Overview](Overview)
 - [Prerequisites](Prerequisites)
@@ -17,7 +17,7 @@ Case Studies Modeled and Analyzed with S#
 =========================================
 
 There are several case studies in the S# repository that are used to design and evaluate
-S#'s modeling and analysis features. The [pressure tank](Pressure Tank Case Study) is the
+S#'s modeling and analysis features. The [pressure tank](Pressure-Tank-Case-Study) is the
 running example used throughout the Wiki.
 
 - [Pressure Tank](Pressure-Tank-Case-Study)
@@ -36,7 +36,7 @@ and the .NET runtime environment. While S# models are represented as C# programs
 still models of the safety-critical systems to be analyzed; in particular, some parts of
 those programs represent the physical environment, hardware components, hydraulic
 subsystems, etc., none of which are software. S# models are closely related to SysML
-blocks representing actual system [components](Components). [Faults](Fault Modeling),
+blocks representing actual system [components](Components). [Faults](Fault-Modeling)
 obviously an important concept in the context of safety analysis, can be conveniently
 modeled. [Models](Models) are modular and can be flexibly composed.
 
@@ -49,7 +49,7 @@ Analyzing Safety-Critical Systems with S#
 ==================================================
 
 S#'s model execution approach unifies model [simulations](Simulations), model tests,
-visualizations, and fully exhaustive [model checking](Model Checking) by executing the S#
+visualizations, and fully exhaustive [model Checking](Model-Checking) by executing the S#
 models in the exact same way with consistent semantics regardless of whether a simulation
 is run or some formula is model checked. Standard C# tools like Visual Studio can be used
 for model development and analysis; in particular, models can be debugged even while model
