@@ -2,7 +2,10 @@ The following lists contain a selection of peer-reviewed publications written by
 for Software & Systems Engineering (ISSE)](http://www.isse.de) in the
 context of model-based safety analysis with S#.
 
-[comment]: # ([Evaluation results](https://github.com/isse-augsburg/ssharp/raw/evaluations-2018-Jan-JSEP2018/Benchmark/Benchmark-Hemodialysis.7z)
+## 2018
+- [Leupolz, J.,Habermaier, A., Reif, W.: __Quantitative and Qualitative Safety Analysis of a Hemodialysis Machine with S#__. To appear. Wiley, 2018](https://dx.doi.org/10.1002/smr.1942)
+([Evaluation results)](https://github.com/isse-augsburg/ssharp/raw/evaluations-2018-Jan-JSEP2018/Benchmark/Benchmark-Hemodialysis.7z)
+
 
 ## 2017
 
