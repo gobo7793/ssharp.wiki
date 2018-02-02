@@ -1,5 +1,3 @@
-# SafetySharp.Odp
-
 *SafetySharp.Odp* is a library that facilitates the modeling of self-organizing systems following the *Organic Design Pattern* (ODP) in S#. It provides base classes to extend, interfaces to implement and default implementations for several typical problems.
 
 ## Getting Started: Creating an ODP-based Model
