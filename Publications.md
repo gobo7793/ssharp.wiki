@@ -5,7 +5,7 @@ context of model-based safety analysis with S#.
 ## 2018
 - Leupolz, J.: __Probabilistic Safety Analysis of Executable Models__. PhD thesis. Under review, 2018 ([Evaluation results and proofs)](https://github.com/isse-augsburg/ssharp/blob/evaluations-2018-Mar-thesis-leupolz/Benchmark/EvaluationResultsAndDetailedProofs.7z)
 
-- [Leupolz, J.,Habermaier, A., Reif, W.: __Quantitative and Qualitative Safety Analysis of a Hemodialysis Machine with S#__. To appear. Wiley, 2018](https://dx.doi.org/10.1002/smr.1942)
+- [Leupolz, J.,Habermaier, A., Reif, W.: __Quantitative and Qualitative Safety Analysis of a Hemodialysis Machine with S#__. Journal of Software: Evolution and Process. Wiley, 2018](https://dx.doi.org/10.1002/smr.1942)
 ([Evaluation results)](https://github.com/isse-augsburg/ssharp/raw/evaluations-2018-Jan-JSEP2018/Benchmark/Benchmark-Hemodialysis.7z)
 
     _Abstract_: This paper reports on our experiences of applying S# ("safety sharp") to model and analyze the
