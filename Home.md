@@ -27,6 +27,7 @@ running example used throughout the Wiki.
 - [Robot Cell](Robot-Cell-Case-Study)
 - [Pill Production](Pill-Production-Case-Study)
 - [ZNN System](ZNN-System-Case-Study)
+- [Testing Hadoop](Testing-Hadoop-Case-Study)
 
 Systematic Modeling of Safety-Critical Systems with S#
 ======================================================
