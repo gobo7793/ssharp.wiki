@@ -2,6 +2,35 @@ The following lists contain a selection of peer-reviewed publications written by
 for Software & Systems Engineering (ISSE)](http://www.isse.de) in the
 context of model-based safety analysis with S#.
 
+## 2018
+- Leupolz, J.: __Probabilistic Safety Analysis of Executable Models__. PhD thesis. To appear, 2018 ([Evaluation results and proofs)](https://github.com/isse-augsburg/ssharp/blob/evaluations-2018-Mar-thesis-leupolz/Benchmark/EvaluationResultsAndDetailedProofs.7z)
+
+
+    _Abstract_: 
+Classical software verification focuses on answering the question if the implementation of a piece of software conforms to a specification.
+Verification plays an essential role in safety-critical domains like railway, automotive, aviation, and also medical devices.
+Another crucial aspect in those domains is the analysis what happens if a specification-conforming system is embedded into a dangerously behaving environment or if parts of the system (e.g., sensors or radio-devices) are malfunctioning.
+Even under such problematic circumstances, the operation of a safety-critical system should not lead to accidents or cause any other form of harm.
+Traditional safety techniques like the fault tree analysis describe a way how an upper bound of the hazard probability can be estimated using the probabilities of the component faults,
+but these traditional safety-analysis techniques have not been designed for software-intensive systems.
+Because of their complex behavior, such software-intensive systems are hard to analyze.
+This thesis presents an approach how such systems can be modeled and analyzed probabilistically using executable modeling languages, i.e., modeling languages that model behavior in an executable way;
+as a consequence, the approach mitigates problems that arise in the probabilistic analysis of software-intensive systems.
+
+
+- [Leupolz, J.,Habermaier, A., Reif, W.: __Quantitative and Qualitative Safety Analysis of a Hemodialysis Machine with S#__. Journal of Software: Evolution and Process. Wiley, 2018](https://dx.doi.org/10.1002/smr.1942)
+([Evaluation results)](https://github.com/isse-augsburg/ssharp/raw/evaluations-2018-Jan-JSEP2018/Benchmark/Benchmark-Hemodialysis.7z)
+
+    _Abstract_: This paper reports on our experiences of applying S# ("safety sharp") to model and analyze the
+case study "hemodialysis machine." The S# safety analysis approach focuses on the question,
+what happens if we place a controller with correct software into an unreliable environment. To
+answer that question, the S# toolchain natively supports the Deductive Cause Consequence
+Analysis, a fully automatic model checking‐based safety analysis technique that determines all
+sets of component faults with the potential of causing a system hazard. Furthermore, S# can give
+an approximate estimate of the hazard's probability. To demonstrate our approach, we created a
+model with a simplified controller of the hemodialysis machine and relevant parts of its environment
+and performed a safety analysis using Deductive Cause Consequence Analysis.
+
 ## 2017
 
 - [Leupolz, J., Knapp, A., Habermaier, A., Reif, W.: __Qualitative and Quantitative Analysis of Safety-Critical Systems with S#__. In International Journal on Software Tools for Technology Transfer. Springer, 2017](https://dx.doi.org/10.1007/s10009-017-0464-3)
