@@ -14,6 +14,7 @@ Get Started
 - [Robot Cell](Robot-Cell-Case-Study)
 - [Pill Production](Pill-Production-Case-Study)
 - [ZNN System](ZNN-System-Case-Study)
+- [Testing Hadoop](Testing-Hadoop-Case-Study)
 
 ## Modeling
 - [Systematic Modeling](Systematic-Modeling-of-Safety-Critical-Systems)
