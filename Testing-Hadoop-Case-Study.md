@@ -14,7 +14,7 @@ The testing hadoop plattform is a simplyfied model of the Hadoop YARN framework.
 The driver connects the yarn model to a real hadoop system executed by hadoop-benchmark
 on a Linux host to test the real system by S#.
 
-![Schematic overview of the testing hadoop model](Images/modelArchitecture_en.png)
+![Schematic overview of the testing hadoop model](Images/yarnModelArchitecture_en.png)
 
 The benchmarks to execute will be chosen by the benchmark controller based on a transition
 system. The client starts the benchmarks on the real cluster through the connector. After
