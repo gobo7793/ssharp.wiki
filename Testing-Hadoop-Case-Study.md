@@ -63,17 +63,16 @@ will be changed on executing the same test without mutants on the adaptive resou
 
 ## References
 
-[1]: Shang-Wen Cheng. „Rainbow: Cost-effective Software Architecture-based Self-
-adaptation“. AAI3305807. Diss. Pittsburgh, PA, USA: Carnegie Mellon University,
-2008. ISBN: 978-0-549-52525-7.
+[1]: Shang-Wen Cheng. 2008. Rainbow: Cost-Effective Software Architecture-Based Self-Adaptation.
+Ph.D. Dissertation. Carnegie Mellon Univ., Pittsburgh, PA, USA. Advisor(s) David Garlan. AAI3305807. 
 
-[2]:  B. Zhang, F. Krikava, R. Rouvoy, and L. Seinturier, “Self-Balancing Job
-Parallelism and Throughput in Hadoop,” in Distributed Applications and
-Interoperable Systems, ser. LNCS, vol. 9687. Springer, 2016, pp. 129–143.
+[2] Zhang B., Křikava F., Rouvoy R., Seinturier L. 2016. Self-Balancing Job Parallelism and Throughput
+in Hadoop. In: Jelasity M., Kalyvianaki E. (eds) Distributed Applications and Interoperable Systems.
+Lecture Notes in Computer Science, vol 9687. Springer, Cham
 
-[3]: B. Eberhardinger, H. Ponsar, G. Siegert, and W. Reif. Case Study: Adaptive Test
-Automation for Testing an Adaptive Hadoop Resource Manager. Institute for
-Software & Systems Engineering, University of Augsburg, Apr. 2018.
+[3]: B. Eberhardinger, H. Ponsar, G. Siegert, and W. Reif. 2018. Case Study: Adaptive Test Automation
+for Testing an Adaptive Hadoop Resource Manager. Institute for Software & Systems Engineering,
+University of Augsburg.
 
-[4]: G. Siegert, "Modellbasierte Testautomatisierung eines verteilten, adaptiven
-Load-Balancing-Systems", Master Thesis. University of Augsburg, 2018.
+[4]: G. Siegert. 2018. Modellbasierte Testautomatisierung eines verteilten, adaptiven Load-Balancing-Systems.
+Master Thesis. University of Augsburg.
