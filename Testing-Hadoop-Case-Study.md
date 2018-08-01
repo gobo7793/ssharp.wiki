@@ -4,7 +4,7 @@ In this case study a real load-balancing will be tested. For this,
 was chosen. The real hadoop cluster is set up on a [Docker](https://www.docker.com) environment
 based on the platform [Hadoop Benchmark](https://github.com/Spirals-Team/hadoop-benchmark)
 to simulate a multi-node cluster. On this case study a test system representing the
-Hadoop YARN framework was created and executed.
+Hadoop YARN framework was created and performed.
 
 This case study is part of the paper [3] and the master thesis [4].
 
