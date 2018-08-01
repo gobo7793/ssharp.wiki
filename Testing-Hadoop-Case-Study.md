@@ -10,7 +10,7 @@ This case study is part of the paper [3] and the master thesis [4].
 
 ## Description
 
-The testing hadoop plattform is a simplyfied model of the Hadoop YARN framework.
+The testing hadoop test system is a simplyfied model of the Hadoop YARN framework.
 The driver connects the yarn model to a real hadoop system executed by hadoop-benchmark
 on a Linux host to test the real system by S#.
 
@@ -58,7 +58,7 @@ real cluster executed with hadoop-benchmark.
 
 The second main challenge is to detect mutations on the adaptive resource manager. For
 this, multiple mutation tests were added to hadoop-benchmark. A mutant will be killed,
-if the MARP value won't be changed during execute a test, especially if the MARP value
+if the MARP value won't be changed during test execution, especially if the MARP value
 will be changed on executing the same test without mutants on the adaptive resource manager.
 
 ## References
